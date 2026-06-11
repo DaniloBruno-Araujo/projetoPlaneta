@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(270deg, #87eff6 0%, #ffffff 100%);
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 80px;
+
+  & .menuIcon {
+    display: none;
+  }
+
+  & nav {
+    display: flex;
+    gap: 50px;
+
+    & a {
+      font-size: 14px;
+      text-decoration: none;
+      color: #000;
+    }
+  }
+}
+
+.heroSection {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 80px;
+
+  & .left-side {
+    width: 604px;
+    display: flex;
+    flex-direction: column;
+    gap: 58px;
+
+    & .content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+
+      & h2 {
+        font-size: 24px;
+        font-weight: 600;
+        color: #ff2323;
+      }
+
+      & h1 {
+        font-size: 40px;
+        font-weight: 800;
+      }
+
+      & p {
+        font-size: 18px;
+        font-weight: 400;
+      }
+    }
+
+    & .btns {
+      display: flex;
+      gap: 16px;
+
+      & .btn01 {
+        border-radius: 16px;
+        padding: 14px 20px;
+        background-color: #4abbc2;
+        text-decoration: none;
+        color: #000;
+        font-weight: 800;
+        font-size: 18px;
+      }
+
+      & .btn02 {
+        border: 2px solid #4abbc2;
+        border-radius: 16px;
+        padding: 14px 20px;
+        text-decoration: none;
+        color: #4abbc2;
+        font-weight: 800;
+        font-size: 18px;
+      }
+    }
+  }
+
+  & .right-side {
+    & img {
+      height: 100%;
+      width: 100%;
+    }
+  }
+}
+
+/* Responsividade */
+
+@media screen and (max-width: 430px) {
+  body {
+    background: linear-gradient(180deg, #ffffff 0%, #87eff6 100%);
+  }
+
+  header {
+    padding: 20px 10px;
+    & .menuIcon {
+      display: block;
+    }
+
+    & nav {
+      display: none;
+    }
+  }
+
+  .heroSection {
+    padding: 40px 10px;
+    flex-direction: column;
+    
+    & .left-side {
+        width: 100%;
+
+        & .content {
+            & h1 {
+                font-size: 32px;
+            }
+        }
+    }
+  }
+}
